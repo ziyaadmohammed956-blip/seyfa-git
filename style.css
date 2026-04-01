@@ -1,0 +1,9 @@
+:root {
+    -primary: #999;
+
+}
+body {
+    box-sizing: box-border;
+    width: 100%;
+    height: 100%
+}
