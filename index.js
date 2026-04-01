@@ -1,1 +1,1 @@
-const assumed = document.getElementById("assume")
+const assumed = document.getElementById("assume");
